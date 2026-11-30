@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tushar Patil – .NET Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef1f5;--surface:#fff;--ink:#14213d;--muted:#55607a;--line:#d3d9e3;--accent:#2f5bff;--on-accent:#fff;color-scheme:light;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1626;--surface:#172036;--ink:#eaf0ff;--muted:#9aa7c4;--line:#2a3654;--accent:#7b97ff;--on-accent:#0f1626;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1626;--surface:#172036;--ink:#eaf0ff;--muted:#9aa7c4;--line:#2a3654;--accent:#7b97ff;--on-accent:#0f1626;color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 "IBM Plex Sans",system-ui,sans-serif}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.5rem}
+nav{display:flex;gap:1.5rem;flex-wrap:wrap;padding:1.5rem 0;font-weight:500}
+nav a{text-decoration:none;color:var(--muted)}
+nav a:hover{color:var(--ink)}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.05;margin:0}
+h1{font-weight:800;font-size:clamp(3.2rem,12vw,8.5rem);letter-spacing:-.04em;margin:3rem 0 1.5rem}
+.role{font-size:1.35rem;max-width:34rem;color:var(--muted);margin:0 0 2rem}
+.btns{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.8rem 1.4rem;border-radius:.5rem;font-weight:500;text-decoration:none;border:2px solid var(--accent)}
+.btn.primary{background:var(--accent);color:var(--on-accent)}
+section{padding:5rem 0 1rem}
+h2{font-size:2.2rem;font-weight:800;letter-spacing:-.02em;margin-bottom:1.5rem}
+p{max-width:40rem;margin:0 0 1rem}
+.skills{display:flex;flex-wrap:wrap;gap:.6rem;padding:0;list-style:none;margin:0}
+.skills li{border:1px solid var(--line);background:var(--surface);padding:.35rem .9rem;border-radius:2rem}
+.grid{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr))}
+.proj{background:var(--surface);border:1px solid var(--line);border-radius:.75rem;padding:1.5rem;display:flex;flex-direction:column}
+.proj h3{font-size:1.4rem;margin-bottom:.5rem}
+.proj p{color:var(--muted);font-size:1rem}
+.proj .tech{font-size:.9rem;color:var(--accent);font-weight:500;margin:0 0 1rem}
+.proj .visit{margin-top:auto;font-weight:500;color:var(--accent)}
+.job{border-left:3px solid var(--accent);padding-left:1.25rem;margin-bottom:1.75rem}
+.job h3{font-size:1.25rem}
+.job .when{color:var(--muted);margin:.25rem 0 .5rem;font-size:.95rem}
+.job ul{margin:0;padding-left:1.1rem;max-width:40rem}
+footer{margin-top:5rem;padding:2rem 0 3rem;border-top:1px solid var(--line);color:var(--muted)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav aria-label="Main">
+    <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+  </nav>
+
+  <header>
+    <h1>Tushar Patil</h1>
+    <p class="role">.NET developer in Nagpur, India. I build and maintain e-commerce websites with C#, ASP.NET MVC, Znode and Shopify.</p>
+    <div class="btns">
+      <a class="btn primary" href="#projects">See my projects</a>
+      <a class="btn" href="#contact">Get in touch</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About me</h2>
+      <p>I am a .NET developer at Nivi Solutions LLC in Nagpur. I work on e-commerce websites built on Znode. The Drew Shoe sites were later moved to Shopify.</p>
+      <p>On the Shopify stores I manage the data the sites run on, and I keep the websites working for customers and dealers. I also develop custom apps for Shopify with React.</p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="skills">
+        <li>C#</li><li>ASP.NET MVC</li><li>Web API</li><li>cshtml (Razor)</li><li>SQL Server</li><li>JavaScript / jQuery</li><li>React</li><li>AJAX</li><li>HTML &amp; CSS</li><li>Znode</li><li>Shopify</li><li>Shopify custom apps</li><li>IIS</li><li>Claude Code</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="grid">
+        <article class="proj">
+          <h3>S&amp;S Sales Corporation</h3>
+          <p>Business website for a supplier of sealants and construction products, with part number search, brand pages, product selection guides and quick order. Built on Znode.</p>
+          <p class="tech">Znode</p>
+          <a class="visit" href="https://www.sssales.com/" target="_blank" rel="noopener">Visit sssales.com</a>
+        </article>
+        <article class="proj">
+          <h3>Drew Shoe</h3>
+          <p>Online store for orthopedic and comfort shoes. Built on Znode, now on Shopify, where I handle the data.</p>
+          <p class="tech">Znode, Shopify</p>
+          <a class="visit" href="https://www.drewshoe.com/" target="_blank" rel="noopener">Visit drewshoe.com</a>
+        </article>
+        <article class="proj">
+          <h3>Drew Shoe Dealer Site</h3>
+          <p>Website for Drew Shoe dealers. Built on Znode, now on Shopify, where I handle the data.</p>
+          <p class="tech">Znode, Shopify</p>
+          <a class="visit" href="https://www.dealer.drewshoe.com/" target="_blank" rel="noopener">Visit dealer site</a>
+        </article>
+        <article class="proj">
+          <h3>Ros Hommerson</h3>
+          <p>Online store for the Ros Hommerson footwear brand. Built on Znode, now on Shopify, where I handle the data.</p>
+          <p class="tech">Znode, Shopify</p>
+          <a class="visit" href="https://www.roshommerson.drewshoe.com/" target="_blank" rel="noopener">Visit Ros Hommerson site</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <div class="job">
+        <h3>.NET Developer, Nivi Solutions LLC</h3>
+        <p class="when">May 2024 to Present · Nagpur</p>
+        <ul>
+          <li>Develop e-commerce websites on Znode using C#, ASP.NET MVC, Web API, cshtml, SQL Server, JavaScript and AJAX.</li>
+          <li>Manage the data used on the Shopify stores after the move from Znode.</li>
+          <li>Develop custom apps for Shopify using React, built with the help of Claude Code.</li>
+          <li>Host and support websites on IIS.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>I am open to new opportunities. Email me or message me on LinkedIn.</p>
+      <div class="btns">
+        <a class="btn primary" href="mailto:tusharpatil034@gmail.com">tusharpatil034@gmail.com</a>
+        <a class="btn" href="https://www.linkedin.com/in/tushar-patil-b07992279/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 Tushar Gangadhar Patil</footer>
+</div>
+</body>
+</html>
